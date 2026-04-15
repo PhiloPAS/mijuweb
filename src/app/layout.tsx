@@ -11,35 +11,35 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://spilldong.app"),
+  metadataBase: new URL("https://miju.app"),
   title: {
-    default: "SpillDong! | Find Local Businesses Near Your Campus",
-    template: "%s | SpillDong!"
+    default: "MiJU | Community Platform",
+    template: "%s | MiJU"
   },
-  description: "Discover the best local businesses near your campus. Find laundry services, food, stores, and pharmacies trusted by students. Built by students, for students.",
-  keywords: ["student directory", "local business", "campus services", "laundry", "food delivery", "student discounts", "pharmacy", "stores"],
-  authors: [{ name: "SpillDong! Team" }],
-  creator: "SpillDong!",
+  description: "Join MiJU - A vibrant community platform connecting suppliers, VIP members, and guild contributors.",
+  keywords: ["community", "suppliers", "VIP members", "guild", "contributors"],
+  authors: [{ name: "MiJU Team" }],
+  creator: "MiJU",
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://spilldong.app",
-    siteName: "SpillDong!",
-    title: "SpillDong! | Find Local Businesses Near Your Campus",
-    description: "Find the best local businesses near your campus. Laundry, food, stores, and more.",
+    url: "https://miju.app",
+    siteName: "MiJU",
+    title: "MiJU | Community Platform",
+    description: "Join MiJU and be part of our amazing community.",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "SpillDong!",
+        alt: "MiJU",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "SpillDong! - Local Business Directory for Students",
-    description: "Find the best local businesses near your campus",
+    title: "MiJU - Community Platform",
+    description: "Join MiJU and be part of our amazing community",
     images: ["/og-image.png"],
   },
   robots: {
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
   appleWebApp: {
     capable: true,
     statusBarStyle: 'default',
-    title: 'SpillDong!',
+    title: 'MiJU',
   },
   formatDetection: {
     telephone: false,

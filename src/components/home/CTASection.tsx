@@ -23,16 +23,21 @@ export function CTASection() {
             <ComingSoonBadge size="lg" className="bg-white/20 border-white/30 text-white" />
           </div>
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
-            Own a Business?
+            Join the Adventure!
           </h2>
           <p className="text-xl text-white/90 mb-8">
-            Join SpillDong! and reach thousands of students in your area. 
-            Get discovered by your next customers today!
+            Whether you're seeking healing at CUREC Hospital 🏥 or ready to clash in the CLAW Guild ⚔️, MiJU is your gaming community hub!
           </p>
-          <Button size="xl" variant="glass" className="bg-white text-brand-600 hover:bg-white/90 border-0">
-            <Users className="w-5 h-5 mr-2" />
-            Add Your Business
-          </Button>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Button size="xl" variant="glass" className="bg-white text-brand-600 hover:bg-white/90 border-0">
+              <Users className="w-5 h-5 mr-2" />
+              Explore CUREC
+            </Button>
+            <Button size="xl" variant="outline" className="bg-brand-400/20 text-white border-white/30 hover:bg-brand-400/30">
+              <Users className="w-5 h-5 mr-2" />
+              Join CLAW
+            </Button>
+          </div>
         </motion.div>
       </div>
     </section>

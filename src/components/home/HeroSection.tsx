@@ -32,10 +32,10 @@ const floatingIcons = [
 // Fun rotating messages
 // ----------------------
 const funMessages = [
-  "No more getting lost finding that laundry place 🧺",
-  "Late-night munchies? We got you covered 🍕",
-  "Supporting local = supporting your neighbor 🤝",
-  "Your campus, your community, your go-to guide 🎯",
+  "🏥 Number 1 Hospital in Growtopia; CUREC",
+  "⚔️ Ready For Clash? Join CLAW",
+  "Healing items & potions at CUREC 💉",
+  "Battle together in CLAW Guild ⚔️",
 ];
 
 export function HeroSection() {
@@ -139,7 +139,7 @@ export function HeroSection() {
               >
                 <Sparkles className="w-5 h-5" />
               </motion.div>
-              <span className="text-sm font-medium">By Students, for Students ✨</span>
+              <span className="text-sm font-medium">By Players, For Players ✨</span>
             </motion.div>
           </motion.div>
 
@@ -157,7 +157,7 @@ export function HeroSection() {
                 transition={{ delay: 0.3 }}
                 className="block mb-3"
               >
-                Stop asking
+                Welcome to MiJU
               </motion.span>
               <motion.span
                 initial={{ opacity: 0, y: 20 }}
@@ -165,7 +165,7 @@ export function HeroSection() {
                 transition={{ delay: 0.5 }}
                 className="block bg-clip-text text-transparent bg-linear-to-r from-yellow-200 via-pink-200 to-purple-200 animate-gradient"
               >
-                "where's the nearest...?"
+                Made by MijuBae
               </motion.span>
             </motion.h1>
           </motion.div>
@@ -198,7 +198,7 @@ export function HeroSection() {
             transition={{ delay: 1, duration: 0.6 }}
             className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16"
           >
-            <Link href="/umkm">
+            <Link href="/curec">
               <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
                 <Button
                   size="xl"
@@ -206,12 +206,12 @@ export function HeroSection() {
                   className="text-white border-white/50 hover:bg-white/30 shadow-2xl backdrop-blur-xl"
                 >
                   <Search className="w-5 h-5 mr-2" />
-                  <span>Start Exploring</span>
+                  <span>CUREC Hospital</span>
                 </Button>
               </motion.div>
             </Link>
 
-            <Link href="/maps">
+            <Link href="/claw">
               <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
                 <Button
                   size="xl"
@@ -219,7 +219,7 @@ export function HeroSection() {
                   className="bg-white/95 text-brand-600 border-white hover:bg-white shadow-2xl backdrop-blur-xl"
                 >
                   <MapPin className="w-5 h-5 mr-2" />
-                  View Map
+                  CLAW Guild
                 </Button>
               </motion.div>
             </Link>
@@ -233,11 +233,10 @@ export function HeroSection() {
             className="flex flex-wrap justify-center items-center gap-6 md:gap-8 max-w-3xl mx-auto"
           >
             {[
-              { icon: Coffee, text: "Food & Drinks", id: "food" },
-              { icon: ShoppingBag, text: "Shopping", id: "shopping" },
-              { icon: Star, text: "Student Rated", id: "rated" },
+              { text: "Punch 👊", id: "punch" },
+              { text: "Build 🏢", id: "build" },
+              { text: "Grow 🌱", id: "grow" },
             ].map((item) => {
-              const Icon = item.icon;
               return (
                 <motion.div
                   key={item.id}
@@ -247,7 +246,6 @@ export function HeroSection() {
                   whileHover={{ scale: 1.05 }}
                   className="flex items-center gap-3 px-5 py-3 rounded-full backdrop-blur-md bg-white/15 border border-white/25 shadow-lg"
                 >
-                  <Icon className="w-5 h-5 text-white" />
                   <span className="text-white font-medium text-sm md:text-base whitespace-nowrap">
                     {item.text}
                   </span>

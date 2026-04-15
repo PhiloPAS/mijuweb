@@ -10,9 +10,9 @@ import { cn } from '@/lib/utils';
 // --- Navigation Items Configuration ---
 const navItems = [
   { href: '/', label: 'Home', icon: Home },
-  { href: '/maps', label: 'Maps', icon: MapPin },
-  { href: '/umkm', label: 'UMKM', icon: Store },
   { href: '/about', label: 'About', icon: Info },
+  { href: '/curec', label: 'CUREC', icon: MapPin },
+  { href: '/claw', label: 'CLAW', icon: Store },
 ];
 
 export function MobileNav() {
@@ -42,7 +42,7 @@ export function MobileNav() {
                 : "text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]"
             )}
           >
-            <span className="text-xl font-bold">SpillDong!</span>
+            <span className="text-xl font-bold">MiJU</span>
           </Link>
           <ThemeToggler />
         </div>

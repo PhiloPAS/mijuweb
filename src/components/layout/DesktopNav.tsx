@@ -10,9 +10,9 @@ import { ComingSoonBadge } from "@/components/common/ComingSoonBadge";
 
 const navItems: Array<{ href: string; label: string; comingSoon?: boolean }> = [
   { href: "/", label: "Home" },
-  { href: "/maps", label: "Maps" },
   { href: "/about", label: "About" },
-  { href: "/umkm", label: "Directory" },
+  { href: "/curec", label: "CUREC" },
+  { href: "/claw", label: "CLAW" },
 ];
 
 export function DesktopNavBar() {
@@ -51,7 +51,7 @@ export function DesktopNavBar() {
               )}
             >
               <span className="text-2xl font-bold group-hover:scale-105 transition-transform">
-                SpillDong!
+                MiJU
               </span>
             </Link>
           </motion.div>
